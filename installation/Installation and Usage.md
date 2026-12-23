@@ -23,7 +23,7 @@ Keywords list and explaination:
     [Valuable] - this item sells decently
     [Junk] - this item is useless (please do not call Bread and Water Junk)
     [MSR:x/y] - Minimum Strength Requirement without/with offhand item
-    [Chop]- can break wooden objects without damaging weapon. Only applies to axes
+    [Axe]- can break wooden objects without damaging weapon. Only applies to axes
 
 Vanilla game keywords:
 
@@ -32,7 +32,7 @@ Vanilla game keywords:
     [FT:y-y2] - Fatigue damage
     [TH] - To Hit bonus (flat bonus for chances to land a hit)
     [RNG] - Range of the item
-    [Axe] - Chop exist in vanilla, just not described anywhere
+    [Axe] - Axe exist in vanilla, just not described anywhere
     Arcane - Every Arcane Weapon can't take weapon damage from anything unless you Crit Fail
     
 Other potentially confusing words:
