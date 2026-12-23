@@ -33,7 +33,7 @@
 {30030}{[Quest] Magick Resistance:+40} // Amulet (it's Cassie's Necklace)
 {30031}{Theodore's Machine Plate} // Theodore's Improved Leather Armour
 {30032}{Theodore} // Theodore
-{30033}{[Quest]} // Old Sprocket Mysterious Ruins of the Wastes
+{30033}{[Quest] Rusty chainwheel.} // Old Sprocket Mysterious Ruins of the Wastes
 {30034}{[Quest] Describes early years of Bates} // The Journal of Gilbert Bates
 {30035}{Thorvald Two Stones} // Thorvald Two Stones
 {30036}{Chukka} // Chukka
@@ -66,7 +66,7 @@
 {30072}{[Quest] Elven skull should be a bit different.} // Skull from the Tomb of Nasrudin
 {30073}{[Quest]} //Quest Map to Stringy Pete's Cove
 {30074}{Salty Seadrick} // Salty Seadrick
-{30075}{D:2-9 FT:2-5 MSR:6/8 [Quest]} // Complexity 0 // Sword of Mannox
+{30075}{[Quest] D:2-9 FT:2-5 MSR:6/8} // Complexity 0 // Sword of Mannox
 {30076}{Kerghan} // Kerghan
 {30077}{Arronax} // Arronax
 {30078}{} // "How to be a Dwarf"
@@ -313,7 +313,7 @@
 {30372}{[Quest] Gambling:+2/20, Haggle:+1/20} // Lucky Medallion
 {30373}{} // Madam Lil's Music Box //UNUSED INGAME
 {30374}{[Quest] This might cause an affair.} // Cassie's Jewelry
-{30375}{D:6-13 FT:1-4 MSR:6/8 [Quest]} // Sword of the Derian Ka
+{30375}{[Quest] D:6-13 FT:1-4 MSR:6/8} // Sword of the Derian Ka
 {30376}{} // Sunken Treasure //UNUSED INGAME
 {30377}{[Quest] Constitution:+2} // Ring of Virility
 {30378}{[Quest] Has custom finish.} // Enchanted Looking Glass
@@ -419,13 +419,13 @@
 {30478}{Note from Lady Druella} // Note from Lady Druella
 {30479}{} //Quest Prowling Master Note 1
 {30480}{} //Quest Prowling Master Note 2
-{30481}{[Quest]} // Prowling Master Note 3
+{30481}{[Quest] This one have a name.} // Prowling Master Note 3
 {30482}{The Mushroom Inn} // The Mushroom Inn
 {30483}{The Sobbing Onion} // The Sobbing Onion
 {30484}{} //UNUSED INGAME Daniel Hallaway's Strongbox
 {30485}{The Bleeding Rose Inn} // The Bleeding Rose Inn
 {30486}{Thieves underground Bag of Jewels} // Thieves underground Bag of Jewels
-{30487}{Magick Resistance:+40 [Quest]} // Cassie's Necklace
+{30487}{[Quest] Magick Resistance:+40} // Cassie's Necklace
 {30488}{[Quest] Madam Lil have her ways around upper class society.} // Gift for Mrs. Regina Halster
 {30489}{[Quest]} // Note for Mrs. Regina Halster
 {30490}{L.N. Renford} // L.N. Renford
@@ -504,9 +504,9 @@
 {30739}{D:5-20(+10) -Align Reaction:(-20) Harm/Lightning/Qlife FT:8-16 PD:10-15(+10) MSR:12/14, On Wear Alignment:(-75), ROH:-20 alignment, MC:100} //FT doesn't fit Sword of Bangelian Scourge
 {30740}{D:5-15(+15) FT:1-8(+8) ROH-FD:20-30 on self or enemy MSR:9/11 MC:75} //MSR doesn't fit Blade of Unholy Fire
 {30741}{D:1-5(+10) DX:(-4) Self-FT:5-10, ROH-Flesh To Stone FT:1-2(+10) MSR:11/13 MC:80} //FT doesn't fit Black Stone Blade
-{30745}{D:5-15 FT:1-9 ER:(-100%) Random Bolt of Lightning ROM:BoL only targets allies MSR:8/10 MC:75 [Chop]} //ROM:BoL doesn't fit Axe of Dark Lightning
-{30746}{D:1-12(+35) FT:1-10(+29) SPD:(-3) ROH-Hasten enemy MSR:8/10 MC:70 [Chop]} //MSR doesn't fit Axe of Lost Time //D:(+60) but capped at 36, FT:(+40) but capped at 30
-{30748}{D:6-15 FT:1-3 ROH-Poisonous Vapors MSR:8/10 MC:40 [Chop]} // Axe of Creeping Death
+{30745}{D:5-15 FT:1-9 ER:(-100%) Random Bolt of Lightning ROM:BoL only targets allies MSR:8/10 MC:75 [Axe]} //ROM:BoL doesn't fit Axe of Dark Lightning
+{30746}{D:1-12(+35) FT:1-10(+29) SPD:(-3) ROH-Hasten enemy MSR:8/10 MC:70 [Axe]} //MSR doesn't fit Axe of Lost Time //D:(+60) but capped at 36, FT:(+40) but capped at 30
+{30748}{D:6-15 FT:1-3 ROH-Poisonous Vapors MSR:8/10 MC:40 [Axe]} // Axe of Creeping Death
 {30750}{D:1-8(+15) Aids enemy:ROH-Heal 45-65FT & Major Heal FT:1-5(+10) MSR:8/10 MC:75} //FT doesn't fit Mace of Betrayal
 {30751}{D:1-8 FT:1-10(+15) RNG:20 ROH-Stasis on self or enemy MSR:9/11 MC:80} //MSR doesn't fit Star of Soul Bonding - ROH is self vs enemy depends who have higher MA, works only if used by player character vs NPC
 {30753}{D:1-8 ROH-Stun, Drain Will or Spawn 3 Hostile Zombies FT:1-10 MSR:10/12 Mana:16 CR(+2) MC:50} //FT doesn't fit Mace of the Damned
@@ -656,7 +656,7 @@
 {31200}{AC:2 DR:1 FR:(+30) NP:+10 Reaction:+20 MC:20} // Complexity +20 // Enchanted Gown
 {31201}{AC:5(+6) DR:7(+12) FR:3(+20) MR:(+10) NP:(+20) MC:80} // Complexity +80 #MISSING: Weight -30 but doesn't fit // Silent Robes
 {31202}{D:1-4 FT:1-2 TH:(+15) SPD:(+2) MSR:3/3 MC:10} // Complexity +10 // Dagger of Pain
-{31203}{D:3-14 FT:2-10 TH:+15 MSR:7/9 [Chop]} // Complexity 0 // Almstead's Axe
+{31203}{D:3-14 FT:2-10 TH:+15 MSR:7/9 [Axe]} // Complexity 0 // Almstead's Axe
 {31204}{AC:2 DR:1 FR:10 MR:10 TC:10} // Complexity -10 // Suit of Resistance
 {31205}{D:1-4 FT:1-2 TH:+15 MSR:2/2} // Finely Honed Dagger
 {31206}{AC:30 DR:10 TC:10} // Tempered Shield
@@ -706,14 +706,14 @@
 {40040}{[Quest] Essence formed from corpse of a Volar's Wisp.} // Volar's Wisp Essence
 {40041}{[Quest] This part will undo all the damage.} // Old Sprocket Bessie Toone Mines
 {40042}{[Quest] Perfect for Halcyon's new altar.} // Torin Quarry Stone 
-{40043}{[Quest]} // Stone
-{40044}{[Quest]} // Stone
-{40045}{[Quest]} // Stone
-{40046}{[Quest]} // Stone
+{40043}{[Quest] The Rock} // Stone
+{40044}{[Quest] The Boulder} // Stone
+{40045}{[Quest] The Megalith} // Stone
+{40046}{[Quest] The Mansonry} // Stone
 {40047}{[Quest] That's the heaviest rock.} // Stone
 {40048}{[Quest] Lady with too much money found a hobby.} // Elven Ruins Funerary Stone  
 {40049}{[Quest] Matthew Jameson's lost ring.} // Matthew Jameson's Wedding Ring
-{40050}{AC:20 DR:30 FR:10 ER:-20 NP:-80 TC:60 [Quest]} //Ashbury Theodore's Technological Plate / Basic Machined Plate
+{40050}{[Quest] AC:20 DR:30 FR:10 ER:-20 NP:-80 TC:60} //Ashbury Theodore's Technological Plate / Basic Machined Plate
 {40051}{[Quest] Note from Maximillian.} // Note from Maximillian confirming receipt of Moonshine
 {40052}{[Quest] Newspaper editorial on Arland-Tarant difficulties} // Newspaper with editorial on Arland-Tarant difficulties
 {40053}{[Quest]} // The Journal of Kraka-tur
