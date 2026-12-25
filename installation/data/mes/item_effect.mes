@@ -7,7 +7,7 @@
 //Weapons
 {6029}{D:1-4 FT:1-2 MSR:3/3} Dagger //changing its description effects unique item descriptions too
 {6030}{D:1-8 FT:1-4 MSR:6/8} Sword //changing its description effects unique item descriptions too
-{6031}{D:1-12 FT:1-9 MSR:8/10 [Chop]} Axe //changing its description effects unique item descriptions too
+{6031}{D:1-12 FT:1-9 MSR:8/10 [Axe]} Axe //changing its description effects unique item descriptions too
 {6032}{D:1-4 FT:1-8 MSR:8/10} Mace
 {6033}{D:4-10 FT:2-5 RNG:10 MSR:5/7 TC:20} Revolver
 {6034}{D:4-16 FT:3-11 MSR:14/18} Broadsword
@@ -23,7 +23,7 @@
 {6044}{[Crafting] D:7-13 FT:3-9 TH:+5 RNG:15 MSR:5/7 TC:35} Fine Revolver
 {6045}{[Crafting] D:4-9 FT:1-5 RNG:15 MSR:8 TC:50} Repeater Rifle
 {6046}{[Crafting] D:8-16 FT:1-10 RNG:15 MSR:8 TC:25} Hunting Rifle
-{6047}{D:1-2 MSR:3/3 TC:1 [Crafting: Mechanical]} Railroad Spike
+{6047}{[Crafting: Mechanical] D:1-2 MSR:3/3 TC:1} Railroad Spike
 {6048}{[Crafting] D:3-12 FT:3-9 MSR:6/8 TC:5} Balanced Sword
 {6049}{D:1-2 FT:4-10 FD:9-17 ED:9-17 RNG:15 MSR:5/7 TC:60} Bronwyck's Gun
 {6050}{D:1-2 MSR:3/3} Rusty Dagger
@@ -42,12 +42,12 @@
 {6063}{D:2-9 FT:3-9 MSR:6/8} Falchion
 {6064}{D:1-8 FT:1-4 AC:(+30) MSR:5/7 MC:15} Sword of Defense
 {6065}{D:1-8(+4) FT:1-4 Succour Beast MSR:6/8 MC:40} Stillwater Blade
-{6066}{D:1-8 FT:1-4 MSR:8/10 [Chop]} Rusty Axe
-{6067}{D:3-14 FT:2-10 MSR:8/10 [Chop]} Quality Axe
-{6068}{D:5-18 FT:3-11 MSR:8/10 TC:40 [Chop]} Power Axe
-{6069}{[Crafting] D:1-16 FT:3-11 MSR:4/6 TC:20 [Chop]} Feather-Weight Axe
-{6070}{D:1-12(+10 Undead) FT:1-9 MSR:8/10 [Offering][Chop] MC:20} Reaper's Axe //MC doesn't fit
-{6071}{D:1-12 FT:1-9 ST:(+1) CN:(+1) MSR:8/10 MC:15 [Chop]} Axe of Strength
+{6066}{D:1-8 FT:1-4 MSR:8/10 [Axe]} Rusty Axe
+{6067}{D:3-14 FT:2-10 MSR:8/10 [Axe]} Quality Axe
+{6068}{D:5-18 FT:3-11 MSR:8/10 TC:40 [Axe]} Power Axe
+{6069}{[Crafting] D:1-16 FT:3-11 MSR:4/6 TC:20 [Axe]} Feather-Weight Axe
+{6070}{D:1-12(+10 Undead) FT:1-9 MSR:8/10 [Offering][Axe] MC:20} Reaper's Axe //MC doesn't fit
+{6071}{D:1-12 FT:1-9 ST:(+1) CN:(+1) MSR:8/10 MC:15 [Axe]} Axe of Strength
 {6072}{D:1-3 FT:1-4 MSR:8/10} Rusty Mace
 {6073}{D:2-5 FT:2-9 MSR:6/8} Quality Mace
 {6074}{D:1-5 FT:1-8 MSR:8/10} Hammer
@@ -107,12 +107,12 @@
 {6128}{D:1-8(+8) FT:1-4(+2) Mana:4 MSR:7/9 MC:50} Magick Sword
 {6129}{D:1-8(+12) FT:1-4(+4) Mana:8 MSR:8/10 MC:75} Mystic Sword
 {6130}{D:1-8(+16) FT:1-4(+8) Mana:16 MSR:9/11 MC:100} Arcane Sword
-{6131}{D:1-12 FT:1-9 PD:20-40 MSR:8/10 TC:25 [Chop]} Envenomed Axe 
-{6132}{D:1-2 FT:1-9 ED:20-30 MSR:8/10 TC:60 [Chop]} Charged Axe 
-{6133}{D:1-12 FT:1-9 FD:30-50 MSR:8/10 TC:75 [Chop]} Pyrotechnic Axe 
-{6134}{D:1-12(+5) FT:1-9(+1) MSR:9/11 MC:25 [Chop]} Charmed Axe 
-{6135}{D:1-12(+10) FT:1-9(+3) Mana:4 MSR:10/12[Chop] MC:50} Magick Axe
-{6136}{D:1-13(+15) FT:1-9(+6) CR:(+3) Mana:8 MSR:11/13[Chop] MC:75} Mystic Axe //MC doesn't fit
+{6131}{D:1-12 FT:1-9 PD:20-40 MSR:8/10 TC:25 [Axe]} Envenomed Axe 
+{6132}{D:1-2 FT:1-9 ED:20-30 MSR:8/10 TC:60 [Axe]} Charged Axe 
+{6133}{D:1-12 FT:1-9 FD:30-50 MSR:8/10 TC:75 [Axe]} Pyrotechnic Axe 
+{6134}{D:1-12(+5) FT:1-9(+1) MSR:9/11 MC:25 [Axe]} Charmed Axe 
+{6135}{D:1-12(+10) FT:1-9(+3) Mana:4 MSR:10/12[Axe] MC:50} Magick Axe
+{6136}{D:1-13(+15) FT:1-9(+6) CR:(+3) Mana:8 MSR:11/13[Axe] MC:75} Mystic Axe //MC doesn't fit
 {6137}{D:3-14(+20) FT:2-10(+9) CR:(+5) Mana:16 MSR:11/13 MC:100} Arcane Axe //MSR doesn't fit
 {6138}{D:1-5(+4) FT:1-9(+2) CR:(+1) Mana:8 MSR:8/10 MC:25} Charmed Mace
 {6139}{D:2-5(+8) FT:2-9(+4) CR:(+2) Mana:16 MSR:9/11 MC:50} Magick Mace //MC doesn't fit
@@ -466,7 +466,7 @@
 {10101}{[Crafting: Therapeutics]} Doolittle's Glyceride
 {10102}{[Crafting: Therapeutics]} Nerve Pills
 {10103}{Perception:+2 for 27 min.} Liquid of Awareness //Duration changes depending on RT-TB game state (27/33/39 min.)
-{10104}{[Junk]} Nimm's Phosphorous Tincture
+{10104}{[Junk] a powerful stimulant, nerve tonic and aphrodisiac.} Nimm's Phosphorous Tincture
 {10105}{[Crafting: Therapeutics] Salt for harsh diseases.} Quinine
 {10106}{} Witch Hazel Extract // UNUSED INGAME
 {10107}{[Crafting: Therapeutics] Mustard plasters.} Rheumatism Cure
@@ -486,13 +486,13 @@
 {10121}{Paralyzes the target for 6 sec.} Potion of Paralysis Paralyzer
 {10122}{[Crafting: Electric][Food]} Lemon
 {10123}{[Crafting: Electric][Food]} Potato
-{10124}{[Quest]} Vial of Dragon's Blood
+{10124}{[Quest] Bottle filled with blood from the fountain.} Vial of Dragon's Blood
 {10125}{[Offering] Works as a strong aphrodisiac.} Passion Root
-{10126}{ST+1 CN+1 DX-1 PE-1 CH-2 IN-3 for 360s [Gift]} Chateau de Be'ron Brandy
+{10126}{[Gift] ST+1 CN+1 DX-1 PE-1 CH-2 IN-3 for 360s.} Chateau de Be'ron Brandy
 {10127}{[Gift] Mix of quinine and tabacco.} Dwarven Snuff
 {10128}{[Gift] Magical essence in water.} Elven Spring Water
 {10129}{[Gift] Staple of quality on your table.} Earl Grey Tea
-{10130}{ST+1 CN+1 DX-1 PE-1 CH-2 IN-3 for 360s [Gift]} Absinthe
+{10130}{[Gift] ST+1 CN+1 DX-1 PE-1 CH-2 IN-3 for 360s.} Absinthe
 {10131}{[Gift] Yum.} Sweet Cakes
 {10132}{+2 to Mental Stats for 27 min.} Vendigrothian Elixir //Duration changes depending on RT-TB game state (27/33/39 min.)
 {10133}{Legendary Potion gives +1 to All Stats Permanently.} Vivifier
@@ -771,7 +771,7 @@
 {15157}{First Component needed to create Technological Item} Component 1
 {15158}{Second Component needed to create Technological Item} Component 2
 {15159}{Casts any random spell:30% chance you will be the target} Jade Wizard Statuette //UNUSED INGAME
-{15160}{[Crafting: Quest][Valuable]} Kathorn Crystal
+{15160}{[Crafting: Quest][Valuable] Green seethru crystal.} Kathorn Crystal
 {15161}{Deals FT:10+CurrentFT to the targets} Knock Out Gas Grenade
 {15162}{Makes living targets flee} Hallucination Grenade
 {15163}{D:1-5 ED:5-30 can of lightning} Electrocution Grenade
