@@ -14,9 +14,9 @@
 {30011}{Prince Auguste Farad} // Prince Auguste Farad
 {30012}{King Farad} // King Farad
 {30013}{Tugal's Statue} // Tugal's Statue
-{30014}{[Quest] +70 Poison Level to the target} // Grunwalde's Poison
+{30014}{[Quest] +70 Poison Level to the target.} // Grunwalde's Poison
 {30015}{} // Black Root's Taxes //UNUSED//
-{30016}{[Quest] Found on a body on shipwreck} // Princess Aria's Amulet
+{30016}{[Quest] Found on a body on shipwreck.} // Princess Aria's Amulet
 {30017}{[Quest] Plays unique melody.} // Music Box (Madam Lil's)
 {30018}{Candlestick} // Candlestick
 {30019}{Vase} // Vase
@@ -34,7 +34,7 @@
 {30031}{Theodore's Machine Plate} // Theodore's Improved Leather Armour
 {30032}{Theodore} // Theodore
 {30033}{[Quest] Rusty chainwheel.} // Old Sprocket Mysterious Ruins of the Wastes
-{30034}{[Quest] Describes early years of Bates} // The Journal of Gilbert Bates
+{30034}{[Quest] Describes early years of Bates.} // The Journal of Gilbert Bates
 {30035}{Thorvald Two Stones} // Thorvald Two Stones
 {30036}{Chukka} // Chukka
 {30037}{Gilbert Bates} // Gilbert Bates
@@ -63,7 +63,7 @@
 {30060}{Alexander the Acolyte} // Alexander the Acolyte
 {30070}{Gunther Willhelm} // Gunther Willhelm
 {30071}{Hadrian the Archaeologist} // Hadrian the Archaeologist
-{30072}{[Quest] Elven skull should be a bit different.} // Skull from the Tomb of Nasrudin
+{30072}{[Quest] Elven skull should look different.} // Skull from the Tomb of Nasrudin
 {30073}{[Quest]} //Quest Map to Stringy Pete's Cove
 {30074}{Salty Seadrick} // Salty Seadrick
 {30075}{[Quest] D:2-9 FT:2-5 MSR:6/8} // Complexity 0 // Sword of Mannox
@@ -138,7 +138,7 @@
 {30196}{Muggs} // Muggs
 {30197}{Larrs} // Larrs
 {30198}{Caleb Malloy} // Caleb Malloy
-{30199}{[Quest] Ale you are supposed to get to Pollock Clan.} // Case of ale
+{30199}{[Quest] Ale you are supposed to get for a Pollock Clan.} // Case of ale
 {30200}{[Quest] Malloy has been waiting for this delivery.} // Case of whiskey
 {30201}{Vermillion Station} // Vermillion Station
 {30202}{Castleton's General Store} // Castleton's General Store
@@ -172,7 +172,7 @@
 {30230}{Richard Leeks} // Richard Leeks
 {30231}{Erick Obsidian} // Erick Obsidian
 {30232}{Drog Black Tooth} // Drog Black Tooth
-{30233}{[Quest] Dexterity:-3 Beauty:+2 Charisma:+1 when carried} // Statue of the goddess Geshtianna
+{30233}{[Quest] Dexterity:-3 Beauty:+2 Charisma:+1 when carried.} // Statue of the goddess Geshtianna
 {30234}{Cyrus} // Cyrus
 {30235}{Edward Willoughsby} // Edward Willoughsby
 {30236}{Perriman Smythe} // Perriman Smythe
@@ -204,7 +204,7 @@
 {30262}{[Quest] Now you can help the elven hunter escape.} // Vine Rope
 {30263}{Sogg Mead Mug} // Sogg Mead Mug
 {30264}{Dwarven Undead} // Dwarven Undead
-{30265}{[Quest] ST+1 CN+1 DX-1 PE-1 CH-2 IN-3 for 360s} // Norian's Potato Moonshine
+{30265}{[Quest] ST+1 CN+1 DX-1 PE-1 CH-2 IN-3 for 360s.} // Norian's Potato Moonshine
 {30266}{Tollo Underhill} // Tollo Underhill
 {30267}{Z'an Al'urin} // Z'an Al'urin
 {30268}{Vollinger} // Vollinger
@@ -304,10 +304,10 @@
 {30363}{- 77 Devonshire Way * Madam Toussaude's House of Secrets -} // - 77 Devonshire Way * Madam Toussaude's House of Secrets -
 {30364}{- 69 Devonshire Way * Madam Lil's -} // - Madam Lil's -
 {30365}{[Quest] Miniaturized steam engine.} // Heron Device
-{30366}{[Quest] Makes living targets flee} // Mr. Fitzgerald's Potion of Dark Power
-{30367}{[Quest]} // Will-o-the-Wisp Essence
-{30368}{[Quest]} // Schreck's Multi-Barreled Pistol
-{30369}{[Quest] IN:-1 and +70 Poison Level to the target} // Lethe Wyvern Venom
+{30366}{[Quest] Makes living targets flee.} // Mr. Fitzgerald's Potion of Dark Power
+{30367}{[Quest] Essence formed from corpse of a Will-o-the-Wisp.} // Will-o-the-Wisp Essence
+{30368}{[Quest] Some kind of schematic.} // Schreck's Multi-Barreled Pistol
+{30369}{[Quest] IN:-1 and +70 Poison Level to the target.} // Lethe Wyvern Venom
 {30370}{[Quest]} // Napha Water
 {30371}{[Quest] Small sack of rubies.} // Flawless Dwarven Rubies
 {30372}{[Quest] Gambling:+2/20, Haggle:+1/20} // Lucky Medallion
@@ -316,7 +316,7 @@
 {30375}{[Quest] D:6-13 FT:1-4 MSR:6/8} // Sword of the Derian Ka
 {30376}{} // Sunken Treasure //UNUSED INGAME
 {30377}{[Quest] Constitution:+2} // Ring of Virility
-{30378}{[Quest] Has custom finish.} // Enchanted Looking Glass
+{30378}{[Quest] Have a custom finish.} // Enchanted Looking Glass
 {30379}{[Quest] Beauty:+2 Charisma:+1} // Jewel of Hebe
 {30380}{Bridge materials} // Bridge Materials
 {30381}{Shrouded Hills Steam Engine} // Shrouded Hills Steam Engine
@@ -409,7 +409,7 @@
 {30468}{} // Tannon Wroughtbringer's Journal
 {30469}{[Quest][Valuable] Ruby described in the book.} // Great Ruby of K'alru
 {30470}{Prowling:+2/20} // Ring of Concealment
-{30471}{[Quest]} // Potion to Heal the Blind
+{30471}{[Quest] Hermit have cutout eyes, how will this work?} // Potion to Heal the Blind
 {30472}{[Quest] Usable only by master locksmith.} // J.T. Morgan's Master Locksmith Tools
 {30473}{Prowling:+2/20} // This description cover both rings Complexity 0 or 40 in Roseborough and Caladon // Ring of Silence
 {30474}{Magick Resistance:(+40) Constitution:(+4) MC:80} // Complexity +80 // Amulet of K'an-el
@@ -427,7 +427,7 @@
 {30486}{Thieves underground Bag of Jewels} // Thieves underground Bag of Jewels
 {30487}{[Quest] Magick Resistance:+40} // Cassie's Necklace
 {30488}{[Quest] Madam Lil have her ways around upper class society.} // Gift for Mrs. Regina Halster
-{30489}{[Quest]} // Note for Mrs. Regina Halster
+{30489}{[Quest] Letter adressed to Devonshire way no. 48.} // Note for Mrs. Regina Halster
 {30490}{L.N. Renford} // L.N. Renford
 {30491}{Tarry Thornpick} // Tarry Thornpick
 {30492}{Magick Full Heal or Resurrect} // Leanore's Legume of Life and Longevity
@@ -494,7 +494,7 @@
 {30679}{D:1-8 FT:3-12 ST:CN:(+1) Heal Rate:(+50%) Major Heal MSR:5 MC:40} //MSR doesn't fit Complexity +40 // Staff of Restoration
 {30680}{AC:14 DR:25 FR:5 ER:-5 NP:-25 ST:CN:DX:BE:(+1) MC:50} // Caladon Crusading Chain
 {30681}{[Quest] Beauty:(+2) MC:20} // Complexity +20 // Great Aunt Ester's Amulet
-{30682}{Perception:+2 Dexterity:+2} // Complexity 0 // Trapmaker Spectacles
+{30682}{Perception:+2 Dexterity:+2 Fancy Glasses.} // Complexity 0 // Trapmaker Spectacles
 {30719}{D:1-4 FT:1-2 Crit Fail:(+20) SPD:(+4) MSR:3/3 MC:10} // Fool's Dagger
 {30720}{D:2-9 FT:2-5 SPD:(-6) MSR:6/8 MC:10} // Lingering Sword
 {30721}{} // Hammer of Impotence //UNUSED INGAME
@@ -544,7 +544,7 @@
 {30837}{(Casts Fireflash every 5 sec on everyone in area) MC:100} // Hellfire Medallion
 {30853}{[Quest] D:1-4 FT:1-2 TH:+15 CR:+10 MSR:3/3} // Blade of Xerxes
 {30864}{[Quest] Magick Resistance:+40} //Pelojian's Amulet
-{30873}{[Quest]} // Book The Journal of Saint Mannox
+{30873}{[Quest] The Journal of Saint Mannox.} // Book The Journal of Saint Mannox
 {30874}{[Quest] Old ragged scarf.} // White Scarf
 {30875}{[Valuable] Locket with picture of a woman inside.} //Cynthia Boggs' Locket
 {30877}{D:1-10 FT:2-5 TH:(+30) RNG:15(+50) CR:(+50) MSR:10 MC:80} //MSR doesn't fit Bow of Ecclesiastes
@@ -637,9 +637,9 @@
 {31174}{AC:45 DR:50 PR:30 FR:30 MA:-Res NP:-20 TC:30} // Iron Clan Armor MA maluses AC:-30 DR:-20 PR:-30 ER:-30 FR:-20
 {31175}{D:15-35 FT:1-8 FD:1-5 TH:+5 MSR:8/10 TC:80} // Iron Clan Hammer
 {31178}{AC:5(+6) DR:7(+12) FR:(+50) MR:(+10) MC:80} // Robe of Fire Protection
-{31182}{[Quest]}//Crash Site Camera//Quest
+{31182}{[Quest] Camera found at the Crashsite.}//Crash Site Camera//Quest
 {31185}{D:1-7 FT:1-10 TH:+10 MSR:8/10} // Lloyd's Hammer
-{31186}{Magick Resistance:(+10) Charm MC:20} // Charming Medallion
+{31186}{Magick Resistance:(+10) Charm spell MC:20} // Charming Medallion
 {31187}{D:1-4 FT:1-2 TH:(+15) RNG:(+1) CR:(+10) MSR:3/3 MC:20} // MC doesn't fit Witch's Dagger
 {31188}{D:3-12 FT:3-9 TH:+15 RNG:20 MSR:5/7 TC:40} // Sharp Shooter's Pistol
 {31189}{D:1-8 FR:1-4 TH:+15 MSR:5/7} // Tempered Sword
@@ -674,9 +674,9 @@
 {40005}{D:1-7 FT:1-10 MSR:6/8} // Malloy's Peacemaker
 {40006}{D:1-5 FT:1-2 TH:-10 RNG:8 MSR:5/7 TC:20} // Lorria's old pistol
 {40007}{D:1-10(+1-10 vs Animals) FT:2-5 RNG:15 MSR:8 MC:15} Elven Hunter's Bow
-{40010}{D:2-10 FT:1-10 MSR:8/10} // Isle of despair pit hammer
-{40011}{D:10-15 MSR:6/8} // Isle of despair pit sword
-{40012}{D:1-20 MSR:8/10} // Isle of despair pit axe
+{40010}{D:2-10 FT:1-10 MSR:8/10 Hammer of Despair.} // Isle of despair pit hammer
+{40011}{D:10-15 MSR:6/8 Sword of Despair.} // Isle of despair pit sword
+{40012}{D:1-20 MSR:8/10 Axe of Despair.} // Isle of despair pit axe
 {40013}{D:5-35 FT:1-10 RNG:12 MSR:5/7 TC:85 [Crafting]} // Pickpocket Master's Pistol
 {40014}{D:1-8(+4) FT:1-4 Succour Beast MSR:6/8 MC:40} // Stillwater Blade
 {40015}{D:10-30 FT:1-15 TH:20 RNG:25 MSR:8 TC:70 [Crafting]} // Firearm Master's Rifle
@@ -685,7 +685,7 @@
 {40019}{[Quest] D:1-4 FT:1-2 MSR:3/3} Weak Blade of Xerxes
 {40020}{D:1-4 FT:1-2 TH:+10 MSR:2/2} // Caladon's Herbalist Dread Dagger
 {40021}{D:1-4 FT:1-2 TH:+15 MSR:2/2} // Tarant's Herbalist Dread Dagger
-{40022}{Its magnetic inversion bubble protects for DR:20 TC:50} // Chapeau of Magnetic Inversion
+{40022}{DR:20 TC:50 Create magnetic inversion bubble (visual effect).} // Chapeau of Magnetic Inversion
 {40023}{AC:4 DR:17 FR:5 NP:-10} // Shrouded Hills - Lukan's Henchman Large Leather Armour
 {40024}{AC:4 DR:17 FR:5 NP:-10} // Shrouded Hills - Lukan's Henchman Large Leather Armour
 {40025}{AC:16 DR:23 ER:(+10) NP:-40(+10) MC:10} // 2813 Mr Winde's special Elven Chain
