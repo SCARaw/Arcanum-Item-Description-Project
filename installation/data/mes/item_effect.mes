@@ -164,21 +164,21 @@
 
 //Armour
 {8042}{} Heavy Wool Clothes
-{8043}{} Guard Leather
+{8043}{AC:9 DR:17 FR:5 NP:-10 Favorite armor for thugs and guards.} Guard Leather
 {8044}{AC:12 DR:23 FR:5 ER:-10 NP:-25 TC:5} Chainmail
 {8045}{AC:30 DR:20 FR:20 NP:-90 ST:(+3) MA:-Res TC:30} Machined Platemail //MA maluses AC:-10 DR:-5 FR:-10 ER:-20 PR:-20
 {8046}{AC:3 DR:2 FR:-15 MR:10} Priest Robes
 {8047}{AC:15(5) DR:20(10) FR:15(5) ER:10(5) PR:5 MR:(20) NP:-80 MC:20} Mithril Platemail //UNUSED INGAME,NP doesn't fit
 {8048}{AC:19(+31) DR:5 FR:(+5) NP:-20 Reaction:-10 MC:60} Dread Armour
 {8049}{} Nice Suit
-{8050}{} Battered Wooden Shield
+{8050}{AC:10 Old wooden shield.} Battered Wooden Shield
 {8051}{AC:2 DR:5 Perception:-1} Helmet
 {8052}{DR:5 D:+3 TC:5} Gauntlets
 {8053}{} Boots
 {8054}{[Valuable]} Fancy Ring //changing its description effects unique item descriptions too
 {8055}{[Valuable]} Medallion //changing its description effects unique item descriptions too
-{8056}{[Crafting] DR:2 D:+1 Sturdy pair of Gloves} Leather Gloves
-{8057}{Dexterity:(+2) TC:25} Charged Ring
+{8056}{[Crafting] DR:2 D:+1 Sturdy pair of gloves.} Leather Gloves
+{8057}{Dexterity:(+2) TC:25 Enhance nervous system.} Charged Ring
 {8058}{} Small Heavy Wool Clothes
 {8059}{} Small Guard Leather
 {8060}{AC:12 DR:21 FR:5 ER:-10 NP:-25 TC:5} Small Chainmail
@@ -232,7 +232,7 @@
 {8108}{AC:15 DR:38 FR:30 ER:-10 NP:-80 TC:10} Large Bronzed Plate
 {8109}{} Large Manservants Uniform
 {8110}{} Jacket
-{8111}{} Studded Leather
+{8111}{AC:10 DR:18 FR:5 NP:-10 Tough leather armor.} Studded Leather
 {8112}{AC:12 DR:23 FR:5 ER:-10 NP:-25 TC:5} Guard Chainmail
 {8113}{AC:15 DR:37 FR:10 ER:-20 NP:-80 TC:60} Guard Plate //UNUSED INGAME
 {8114}{AC:5(+6) DR:7(+12) FR:3(+8) MR:(+10) MC:80} Magick Robes
@@ -240,7 +240,7 @@
 {8116}{AC:11 DR:20 NP:-25 Reaction:-5} Barbarian Clothes
 {8117}{} Rustic Finery
 {8118}{} Small Jacket
-{8119}{} Small Studded Leather
+{8119}{AC:10 DR:18 FR:5 NP:-10 Tough leather armor.} Small Studded Leather
 {8120}{AC:12 DR:21 FR:5 ER:-10 NP:-25 TC:5} Small Guard Chainmail
 {8121}{AC:15 DR:33 FR:10 ER:-20 NP:-80 TC:60} Small Guard Plate //UNUSED INGAME
 {8122}{AC:5(+6) DR:7(+12) FR:3(+8) MR:(+10) MC:80} Small Magick Robes
@@ -248,12 +248,12 @@
 {8124}{AC:11 DR:20 NP:-25 Reaction:-5} Small Barbarian Clothes
 {8125}{} Small Rustic Finery
 {8126}{} Rags
-{8127}{} Large Studded Leather
+{8127}{AC:10 DR:18 FR:5 NP:-10 Tough leather armor.} Large Studded Leather
 {8128}{[Crafting] AC:20 DR:45 FR:30 NP:-35 TC:20} Large Elite Plate
 {8129}{} Large Rustic Finery
 {8130}{[Crafting] AC:13 DR:24 FR:5 ER:-10 NP:-25 TC:20} Feather-Weight Chain //MA:+Weight
 {8131}{[Crafting] AC:13 DR:23 FR:5 ER:-10 NP:-25 TC:20} Small Feather-Weight Chain //MA:+Weight
-{8132}{[Crafting] Sturdy ring made of copper} Copper Ring //changing its description effects unique item descriptions too
+{8132}{[Crafting] Sturdy ring made of copper.} Copper Ring //changing its description effects unique item descriptions too
 {8133}{AC:2 DR:1} Plain Dress
 {8134}{} Small Plain Dress Small Ladies City Dweller Clothes
 {8135}{} NO GOOD Large Ladies City Dweller Clothes
@@ -284,7 +284,7 @@
 {8160}{Beauty:(+2) MC:40} Medallion of Beauty
 {8161}{Magick Resistance:(+40) MC:80} Dorian Amulet
 {8162}{[Valuable]} Decent Gold Ring
-{8163}{} Gilbert Bates' Ring
+{8163}{[Quest] Ring given to you by a dying gnome.} Gilbert Bates' Ring
 {8164}{AC:(+10) DR:(+10) MC:40} Ring of Protection
 {8165}{Crit Rate:(+5), Gambling:(+1/20) MC:40} Fated Ring
 {8166}{DR:10 NP:-10 TC:5} Metal Boots
@@ -311,7 +311,7 @@
 {8187}{Its magnetic inversion bubble protects for DR:20 TC:50} Chapeau of Magnetic Inversion
 {8188}{AC:3 DR:7 PE:-1 Lowers light penalty MA scaled, MC:40} Helm of Light
 {8189}{AC:3(+15) DR:7 Perception:-1 MC:20} Geleam's Helm
-{8190}{} Wooden Shield
+{8190}{AC:15 Simple wooden shield.} Wooden Shield
 {8191}{} Dented Iron Shield
 {8192}{[Crafting] AC:30} Quality Iron Shield
 {8193}{} Kite Shield
@@ -322,7 +322,7 @@
 {8198}{AC:20(5) DR:15(7) FR:10(10) ER:-20 Heal Rate:(+%40) NP:-80 MC:40} //NP doesn't fit Minute Platemail of Regeneration
 {8199}{[Crafting] AC:18 DR:0 Perception:-1 TC:20} Great Helm
 {8200}{AC:2 DR:1 NP:-10 Reaction:+20} Sunday's Best Dress
-{8201}{} Officer's Uniform
+{8201}{AC:6 DR:19 FR:3 Stylish black uniform worn by guards.} Officer's Uniform
 {8202}{} Small Officer's Uniform
 {8203}{Max Followers: +1, Increased Reaction Adjustment} Amulet of Leadership //UNUSED INGAME
 {8204}{AC:6 DR:9 PE:-1 Magic Aptitude:(+20) Alignment:(-20) MC:40} Dark Helm
@@ -405,7 +405,7 @@
 {8281}{[Valuable]} Sapphire Ring
 {8282}{[Valuable]} Diamond Ring
 {8283}{[Looks decorative from afar.} Wooden Ring
-{8284}{Shiny ring} Silver Ring
+{8284}{Shiny ring.} Silver Ring
 {8285}{[Valuable]} Mithril Ring
 {8286}{[Valuable]} Emerald Necklace
 {8287}{[Valuable][Offering]} Ruby Necklace
@@ -496,16 +496,16 @@
 {10131}{[Gift] Yum.} Sweet Cakes
 {10132}{+2 to Mental Stats for 27 min.} Vendigrothian Elixir //Duration changes depending on RT-TB game state (27/33/39 min.)
 {10133}{Legendary Potion gives +1 to All Stats Permanently.} Vivifier
-{10134}{Heals up to 80pts of Health, MA scaled. MC:80} Greater Healing
-{10135}{Restores up to 30pts of Fatigue, MA scaled. MC:50} Light Fatigue Restore
-{10136}{Restores up to 70pts of Fatigue, MA scaled. MC:80} Greater Fatigue Restore
-{10137}{Heals up to 120pts of Poison, MA scaled. MC:50} Heal Poison
-{10138}{Heals up to 120pts of Health, Poison, Fatigue, MA scaled. MC:80} Morgana's Tears
-{10139}{Halves fatigue consumption for 60 sec. MC:50} Fatigue Slower
-{10140}{Boosts Intelligence by 10 points for 60 sec. MC:50} Essence of Intellect
-{10141}{Speed:+20 for 60 sec. MC:50} Potion of Haste
-{10142}{Damage Resistance:+20 for 60 sec. MC:50} Liquid of Skin Thickening
-{10143}{Poison Resistance:+80 for 60 sec. MC:50} Kalispi's Venom
+{10134}{MC:50 Heals up to 80pts of Health, MA scaled.} Greater Healing
+{10135}{MC:50 Restores up to 30pts of Fatigue, MA scaled.} Light Fatigue Restore
+{10136}{MC:80 Restores up to 70pts of Fatigue, MA scaled.} Greater Fatigue Restore
+{10137}{MC:50 Heals up to 120pts of Poison, MA scaled.} Heal Poison
+{10138}{MC:80 Heals up to 120pts of Health, Poison, Fatigue, MA scaled.} Morgana's Tears
+{10139}{MC:50 Halves fatigue consumption for 60 sec.} Fatigue Slower
+{10140}{MC:50 Boosts Intelligence by 10 points for 60 sec.} Essence of Intellect
+{10141}{MC:50 Speed:+20 for 60 sec.} Potion of Haste
+{10142}{MC:50 Damage Resistance:+20 for 60 sec.} Liquid of Skin Thickening
+{10143}{MC:50 Poison Resistance:+80 for 60 sec.} Kalispi's Venom
 {10144}{Restores the life of the target.} Restore Life
 
 //Scrolls
@@ -677,7 +677,7 @@
 
 // Items
 {15065}{} Generic Item 1a
-{15066}{Can be repaired and reused if not destroyed [Crafting]} Mechanized Arachnid
+{15066}{[Crafting] Can be repaired and reused if not destroyed.} Mechanized Arachnid
 {15067}{} Stillwater trap (empty) //Quest
 {15068}{There is a rabbit inside.} Stillwater trap (full) //Quest
 {15069}{[Crafting: Chemistry] Metal is a good conductor.} Metal Plates
@@ -701,7 +701,7 @@
 {15087}{[Crafting: Smithy] Quality metal popular among smiths.} Steel
 {15088}{[Crafting: Smithy] Well made hilt, comfortable to hold.} Fine Hilt and Guard
 {15089}{[Crafting: Therapeutics] Heat expand Mercury in Glass tube.} Thermometer 
-{15090}{[Crafting: Mechanical]} Small Steam Engine
+{15090}{[Crafting: Mechanical] less powerful version of steam engine.} Small Steam Engine
 {15091}{[Crafting: Mechanical] Large Cogs for heaviest machines.} Large Gears
 {15092}{Poison leaks across this robotic spider's legs.} Mechanized Arachnid (poison)
 {15093}{[Crafting: Guns] Does it still work?} Ancient Gun Chassis
@@ -723,11 +723,11 @@
 {15109}{[Crafting: Electric] Accumulates big charges of energy.} Large Capacitor
 {15110}{[Crafting: Electric] High-frequency electro-transmiter.} Tesla Coil
 {15111}{[Crafting: Explosives] Gunpowder, can cause explosions.} Black Powder
-{15112}{3x3 fire curtain for 10 sec., damages everyone [Crafting]} Fire Obstruction
+{15112}{[Crafting] 3x3 fire curtain for 10 sec., damages everyone.} Fire Obstruction
 {15113}{} Breach Loading Chamber //UNUSED INGAME
 {15114}{[Crafting: Guns] Complex self-loading gun system.} Auto Loading Chamber
 {15115}{[Crafting: Mechanical] Set of matching gears.} Clock Parts
-{15116}{Moves randomly and draws enemy attention [Crafting]} Clockwork Decoy
+{15116}{[Crafting] Moves randomly and draws enemy attention.} Clockwork Decoy
 {15117}{[Valuable] Wellmade watch, essential for upper class.} Pocket Watch
 {15118}{[Crafting: Guns] Common part of hydraulic installations.} Small Metal Tube
 {15119}{[Crafting: Smithy] Leftovers from tailoring.} Leather Straps
@@ -743,10 +743,10 @@
 {15129}{[Valuable] Unfaceted Emerald Gem.} Rough-Cut Emerald
 {15130}{[Valuable] Unfaceted Diamond Gem.} Rough-Cut Diamond
 {15131}{[Offering][Valuable] Unfaceted Ruby Gem.} Rough-Cut Ruby
-{15132}{D:5-30 FD:5-30 Knockback [Crafting]} Explosive Grenade
+{15132}{[Crafting] D:5-30 FD:5-30 Knockback.} Explosive Grenade
 {15133}{Who needs followers when you can craft one?} Automaton
-{15134}{D:100-200 FD:5-20 Fuse 11 sec. [Crafting]} Dynamite
-{15135}{[Crafting: Chemistry] Compound used in Cameras.} Bromide
+{15134}{[Crafting] D:100-200 FD:5-20 Fuse 11 sec.} Dynamite
+{15135}{[Crafting: Chemistry] Compound used in cameras.} Bromide
 {15136}{[Crafting: Chemistry] Ideal for cleaning.} Potassium Chloride
 {15137}{[Crafting: Electric] Conduct power from batteries.} Small Electrical Parts
 {15138}{[Crafting: Explosives] Salt used to preserve the meat.} Saltpeter // Saltpeter is sold in general store, its SALT
@@ -762,9 +762,9 @@
 {15148}{[Crafting: Guns] Looks like it burst broken on shot.} Broken Flintlock Pistol
 {15149}{[Crafting: Mechanical] Magnetic needle that points north.} Compass
 {15150}{Causes blindness for 10sec. TH:-30 for affected enemies.} Flash Grenade
-{15151}{3x3 smoke veil for 10 sec. stops ranged attacks [Crafting]} Smoke Grenade
-{15152}{Stuns living targets for 1-5 sec. [Crafting]} Stun Grenade
-{15153}{3x3 fire curtain for 10 sec., damages everyone [Crafting]} Fire Obstruction
+{15151}{[Crafting] 3x3 smoke veil for 10 sec. prevents ranged attacks.} Smoke Grenade
+{15152}{[Crafting] Stuns living targets for 1-5 sec.} Stun Grenade
+{15153}{[Crafting] 3x3 fire curtain for 10 sec., damages everyone.} Fire Obstruction
 {15154}{[Crafting: Guns] Revolver stripped down to parts.} Revolver Parts
 {15155}{[Crafting: Smithy] Sturdy plate of a steel alloy.} Dwarven Steel
 {15156}{} Camera
@@ -772,10 +772,10 @@
 {15158}{Second Component needed to create Technological Item} Component 2
 {15159}{Casts any random spell:30% chance you will be the target} Jade Wizard Statuette //UNUSED INGAME
 {15160}{[Crafting: Quest][Valuable] Green seethru crystal.} Kathorn Crystal
-{15161}{Deals FT:10+CurrentFT to the targets} Knock Out Gas Grenade
-{15162}{Makes living targets flee} Hallucination Grenade
-{15163}{D:1-5 ED:5-30 can of lightning} Electrocution Grenade
-{15164}{D:25-50 FT:10-20 Knockback} Concussion Grenade
+{15161}{Deals FT:10+CurrentFT to the targets.} Knock Out Gas Grenade
+{15162}{Makes living targets flee.} Hallucination Grenade
+{15163}{D:1-5 ED:5-30 can of lightning.} Electrocution Grenade
+{15164}{D:25-50 FT:10-20 Knockback.} Concussion Grenade
 {15165}{Paralyzes targets for 6 sec.} Paralysis Grenade
 {15166}{Creates 3x3 poison curtain PD:15-25 per sec. lasts 30 sec.} Mustard Gas Grenade
 {15167}{[Crafting: Mechanical] Arrangement of ropes and pulleys.} Boat Rigging
@@ -784,12 +784,12 @@
 {15170}{Follows you and sheds light around itself.} Illuminated Decoy
 {15171}{D:5-30 FD:5-30 It has a nasty surprise when destroyed.} Explosive Decoy
 {15172}{} UNUSED Automaton Gunner //UNUSED INGAME
-{15173}{D:100-200 FD:5-20 Explodes after 10 sec. [Untraceable]} Time Bomb
-{15174}{D:100-200 FD:5-20 Throw & use detonator[Untraceable]} Plastique
+{15173}{D:100-200 FD:5-20 Explodes after 10 sec.} Time Bomb
+{15174}{D:100-200 FD:5-20 Throw & use detonator.} Plastique
 {15175}{Detonates all planted plastiques.} Detonator
 {15176}{} UNUSED Medical Arachnid //UNUSED INGAME
 {15177}{[Crafting: Mechanical] Small, well as small as they go.} Minute Steam Works
-{15178}{Allows use of the picklocks skill.} Crude Lockpicks 
+{15178}{Allows use of the picklocks skill, they never break.} Crude Lockpicks 
 {15179}{Uses your Heal skill to restore health and cure injuries.} Bandages
 {15180}{[Quest] Toone family members are valid recipients.} Deed to the Bessie Toone Mine
 {15181}{[Offering] Carved wooden statue.} Li'tani
@@ -820,7 +820,7 @@
 {15206}{} Medical Kit //UNUSED INGAME
 {15207}{[Crafting: Explosives] Distilled crude oil used in lamps.} Kerosene
 {15208}{[Crafting] Piece of cloth, too dirty for bandage.} Rag
-{15209}{D:3-15 FD:3-15 Knockback} Molotov Cocktail
+{15209}{D:3-15 FD:3-15 Knockback.} Molotov Cocktail
 {15210}{[Junk]} Wisp Essence
 {15211}{[Quest] Essence formed from corpse of a Volar's Wisp.} Volar's Wisp Essence
 {15212}{Healing Robot Spider, it's awesome.} Medical Arachnid
