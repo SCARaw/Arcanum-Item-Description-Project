@@ -25,7 +25,8 @@ or fork the whole thing and edit-in your changes and submit contributions
 or use Discord for Arcanum: https://discord.com/invite/KT7sRzY and pass me your edit or whats not :)
 
 ## Example
-![image](https://github.com/user-attachments/assets/b19336d4-e5d4-4170-bce6-1df6b821afcf)
+<img width="1813" height="777" alt="AID panel" src="https://github.com/user-attachments/assets/d38b180b-6ca9-4caa-beab-2bb840746e55" />
+
 
 
 ## Release
